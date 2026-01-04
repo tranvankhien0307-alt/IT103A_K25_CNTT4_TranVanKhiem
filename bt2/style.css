@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.footer {
+    background-color: #87bdf2;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    line-height: 1.6;
+}
+
+.footer a {
+    color: blue;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.footer a:hover {
+    color: red;
+}

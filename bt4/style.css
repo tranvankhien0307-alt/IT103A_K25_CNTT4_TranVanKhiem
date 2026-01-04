@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+.box {
+    background-color: #f4f4f9;   /* màu nền theo đề */
+    width: 70%;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.box h2 {
+    color: #1e90ff;              /* màu chữ Giới Thiệu & Liên Hệ */
+    text-align: center;
+}
+
+.box p {
+    font-size: 14px;
+    line-height: 1.6;
+}

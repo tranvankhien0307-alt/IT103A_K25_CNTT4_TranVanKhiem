@@ -1,0 +1,17 @@
+.banner {
+    background-color:  #1eff29;   
+    text-align: center;          
+    padding: 15px 0;            
+}
+
+.banner h1 {
+    font-size: 60px;            
+    font-weight: bold;          
+    margin: 0;                   
+}
+
+.banner p {
+    font-size: 26px;
+    font-style: italic;          
+    margin-top: 10px;
+}

@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.form-box {
+    width: 400px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.form-box h2 {
+    background-color: #1e90ff;   
+    color: white;
+    padding: 10px;
+}
+
+.form-box label {
+    display: block;
+    margin-top: 15px;
+}
+
+
+.form-box input,
+.form-box textarea {
+    width: 90%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #1e90ff;  
+}
+
+.form-box button {
+    margin-top: 15px;
+    padding: 8px 15px;
+    background-color: #00bfff;  
+    color: white;
+    border: none;
+    cursor: pointer;
+}
